@@ -138,6 +138,7 @@ Run the Python source files:
 
 ```shell
 uv run python -m datafun_05_sql.case_duckdb_retail
+uv run python -m datafun_05_sql.jugurtha_duckdb_civic_event
 ```
 
 Run Python checks and tests (as available):
